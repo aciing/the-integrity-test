@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b0910">
+  <meta name="description" content="THE INTEGRITY TEST — kampanye literasi digital tentang plagiarisme dan integritas akademik.">
+  <title>THE INTEGRITY TEST // Digital Academic Awareness</title>
+  <style>
+    :root{
+      --bg:#0b0910; --panel:#14111b; --panel2:#1b1624; --line:#34283f;
+      --text:#f4f0f7; --muted:#aaa0b5; --purple:#b68cff; --purple2:#8056c9;
+      --yellow:#e6c85c; --red:#d86a72; --mono:"Courier New",monospace;
+      --sans:Arial,Helvetica,sans-serif;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:
+      radial-gradient(ellipse at 80% 10%,rgba(111,65,160,.16),transparent 34%),
+      radial-gradient(ellipse at 8% 58%,rgba(138,93,65,.08),transparent 30%),var(--bg);
+      color:var(--text);font-family:var(--sans);line-height:1.6}
+    body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.12;
+      background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),
+      linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);
+      background-size:38px 38px;mask-image:linear-gradient(to bottom,black,transparent 85%)}
+    a{color:inherit}
+    .wrap{width:min(1100px,calc(100% - 40px));margin:auto}
+    header{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid rgba(182,140,255,.18)}
+    .brand{font:700 13px var(--mono);letter-spacing:.16em;color:var(--purple)}
+    .status{font:11px var(--mono);letter-spacing:.12em;color:#b9e4c8}
+    .status:before{content:"";display:inline-block;width:7px;height:7px;background:#79d69b;border-radius:50%;margin-right:9px;box-shadow:0 0 12px #79d69b}
+    .hero{min-height:650px;display:grid;grid-template-columns:1.15fr .85fr;gap:50px;align-items:center;padding:72px 0 80px}
+    .eyebrow{font:12px var(--mono);letter-spacing:.2em;color:var(--yellow);margin:0 0 22px}
+    h1{font-size:clamp(46px,7vw,82px);line-height:.94;letter-spacing:-.065em;margin:0;max-width:700px}
+    h1 span{color:var(--purple);display:block;text-shadow:0 0 28px rgba(182,140,255,.2)}
+    .sub{font-size:clamp(17px,2vw,21px);color:#d2c9dc;max-width:610px;margin:26px 0 12px}
+    .desc{color:var(--muted);max-width:570px;font-size:15px}
+    .actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:34px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:15px 22px;text-decoration:none;
+      font:700 12px var(--mono);letter-spacing:.12em;border:1px solid var(--purple);transition:.2s}
+    .btn-primary{background:var(--purple);color:#100b17;box-shadow:0 0 28px rgba(182,140,255,.18)}
+    .btn-primary:hover{background:#d0b7ff;transform:translateY(-2px)}
+    .btn-secondary{color:var(--text);border-color:var(--line)}
+    .btn-secondary:hover{border-color:var(--purple);color:var(--purple)}
+    .micro{margin-top:18px;color:#81768e;font:10px var(--mono);letter-spacing:.08em}
+    .terminal{background:linear-gradient(145deg,rgba(28,22,37,.96),rgba(15,12,20,.96));border:1px solid #49365a;
+      box-shadow:0 25px 80px rgba(0,0,0,.38);position:relative;padding:26px;overflow:hidden}
+    .terminal:after{content:"";position:absolute;right:-70px;top:-70px;width:190px;height:190px;border:1px solid rgba(182,140,255,.18);transform:rotate(45deg)}
+    .term-top{display:flex;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:15px;color:#988aa7;font:10px var(--mono);letter-spacing:.13em}
+    .warning{margin:34px 0 22px;padding:13px 14px;border-left:3px solid var(--yellow);background:rgba(230,200,92,.07);color:#e9d98f;font:11px var(--mono);letter-spacing:.08em}
+    .term-title{font:700 26px var(--mono);line-height:1.2;margin:0 0 12px}
+    .term-copy{font-size:13px;color:var(--muted);margin:0}
+    .term-lines{margin-top:32px;display:grid;gap:13px}
+    .term-line{display:flex;justify-content:space-between;gap:14px;font:11px var(--mono);color:#b8adc4}
+    .term-line b{color:var(--purple);font-weight:400}
+    .bar{height:5px;background:#302638;margin-top:8px}
+    .bar i{display:block;height:100%;width:0;background:var(--purple);animation:load 1.4s ease-out .2s forwards}
+    @keyframes load{to{width:100%}}
+    .section{padding:72px 0;border-top:1px solid rgba(182,140,255,.13)}
+    .section-label{font:11px var(--mono);letter-spacing:.2em;color:var(--purple);margin:0 0 12px}
+    h2{font-size:clamp(28px,4vw,42px);letter-spacing:-.04em;line-height:1.1;margin:0 0 18px}
+    .section-intro{max-width:670px;color:var(--muted);margin:0}
+    .levels{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:32px}
+    .level{padding:23px;background:var(--panel);border:1px solid var(--line);min-height:180px}
+    .level small{font:10px var(--mono);color:var(--yellow);letter-spacing:.14em}
+    .level h3{font:700 17px var(--mono);margin:18px 0 8px}
+    .level p{font-size:13px;color:var(--muted);margin:0}
+    .notice{display:flex;gap:18px;align-items:flex-start;padding:23px;border:1px solid rgba(230,200,92,.3);background:rgba(230,200,92,.045);margin-top:30px}
+    .notice strong{font:12px var(--mono);letter-spacing:.1em;color:var(--yellow);display:block;margin-bottom:6px}
+    .notice p{margin:0;color:var(--muted);font-size:13px}
+    .final{padding:70px 28px;text-align:center;background:linear-gradient(145deg,#1c1527,#100d16);border:1px solid #49365a}
+    .final h2{max-width:650px;margin:0 auto 16px}
+    .final p{color:var(--muted);max-width:590px;margin:0 auto 28px}
+    footer{padding:30px 0 38px;color:#766d80;font:10px var(--mono);letter-spacing:.1em;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    .reveal{opacity:0;transform:translateY(15px);animation:reveal .7s ease forwards}
+    .reveal.delay{animation-delay:.15s}
+    @keyframes reveal{to{opacity:1;transform:none}}
+    @media(max-width:800px){
+      .hero{grid-template-columns:1fr;gap:35px;padding:62px 0}
+      .terminal{max-width:600px}
+      .levels{grid-template-columns:1fr}
+      .level{min-height:auto}
+      header{height:66px}
+    }
+    @media(max-width:480px){
+      .wrap{width:min(100% - 30px,1100px)}
+      .hero{min-height:auto;padding:55px 0}
+      .terminal{padding:20px}
+      .btn{width:100%}
+      .section{padding:55px 0}
+      footer{font-size:9px}
+    }
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+  </style>
+</head>
+<body>
+  <header class="wrap">
+    <div class="brand">T.I.T // 2026</div>
+    <div class="status">SYSTEM ONLINE</div>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <div class="reveal">
+        <p class="eyebrow">DIGITAL ACADEMIC AWARENESS // 001</p>
+        <h1>THE <span>INTEGRITY</span> TEST</h1>
+        <p class="sub">Satu karya. Banyak godaan. Seberapa jauh integritasmu bertahan?</p>
+        <p class="desc">Di dunia digital, mengambil informasi hanya membutuhkan beberapa klik. Namun, apakah kamu tahu batas antara menggunakan referensi dan mengambil karya orang lain?</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://docs.google.com/forms/d/e/1FAIpQLSdMrfg4fi-KqxCF5vwdxEK4jzVnBNu0Y7l_l2noy_G1UXkMfg/viewform" target="_blank" rel="noopener noreferrer">START THE TEST <span aria-hidden="true">↗</span></a>
+          <a class="btn btn-secondary" href="#briefing">READ THE BRIEFING</a>
+        </div>
+        <p class="micro">NO ACCOUNT REQUIRED // ANSWER HONESTLY // KEEP YOUR INTEGRITY</p>
+      </div>
+
+      <aside class="terminal reveal delay" aria-label="Mission briefing">
+        <div class="term-top"><span>MISSION CONTROL</span><span>FILE_001</span></div>
+        <div class="warning">! ACADEMIC INTEGRITY PROTOCOL</div>
+        <h2 class="term-title">YOUR CHOICE<br>MATTERS.</h2>
+        <p class="term-copy">Tes singkat untuk menguji pemahaman, kebiasaan digital, dan keputusanmu dalam situasi akademik.</p>
+        <div class="term-lines">
+          <div>
+            <div class="term-line"><span>MISSION STATUS</span><b>READY</b></div>
+            <div class="bar"><i></i></div>
+          </div>
+          <div class="term-line"><span>TOPIC</span><b>ANTI-PLAGIARISM</b></div>
+          <div class="term-line"><span>MODE</span><b>SELF ASSESSMENT</b></div>
+          <div class="term-line"><span>ACCESS</span><b>OPEN</b></div>
+        </div>
+      </aside>
+    </section>
+
+    <section class="section" id="briefing">
+      <div class="wrap">
+        <p class="section-label">01 // MISSION BRIEFING</p>
+        <h2>Kenali batasnya.<br>Jaga integritasnya.</h2>
+        <p class="section-intro">Menggunakan internet dan AI untuk belajar bukanlah masalah dengan sendirinya. Yang penting adalah bagaimana kita mengolah informasi, memeriksa kebenarannya, menghargai sumber, dan mengikuti aturan akademik.</p>
+        <div class="levels">
+          <article class="level">
+            <small>LEVEL 01</small>
+            <h3>KNOWLEDGE</h3>
+            <p>Kenali pengertian plagiarisme, contoh tindakan, dan cara menggunakan referensi dengan benar.</p>
+          </article>
+          <article class="level">
+            <small>LEVEL 02</small>
+            <h3>DIGITAL BEHAVIOR</h3>
+            <p>Refleksikan kebiasaanmu saat menggunakan internet dan teknologi AI untuk mengerjakan tugas.</p>
+          </article>
+          <article class="level">
+            <small>LEVEL 03</small>
+            <h3>INTEGRITY DECISION</h3>
+            <p>Hadapi situasi akademik dan tentukan keputusan yang mencerminkan tanggung jawab.</p>
+          </article>
+        </div>
+        <div class="notice">
+          <div aria-hidden="true" style="font-size:22px;color:var(--yellow)">⚠</div>
+          <div><strong>BE HONEST WITH YOUR ANSWERS</strong><p>Tidak perlu mencari jawaban yang terlihat paling sempurna. Jawablah sesuai pemahaman dan pengalamanmu. Respons digunakan untuk keperluan project akademik ini.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="final">
+          <p class="section-label">02 // ACCESS TERMINAL</p>
+          <h2>Ready to test your integrity?</h2>
+          <p>Luangkan beberapa menit untuk mengikuti tes. Setiap jawaban menjadi bagian dari refleksi tentang kejujuran dan tanggung jawab di ruang digital.</p>
+          <a class="btn btn-primary" href="https://docs.google.com/forms/d/e/1FAIpQLSdMrfg4fi-KqxCF5vwdxEK4jzVnBNu0Y7l_l2noy_G1UXkMfg/viewform" target="_blank" rel="noopener noreferrer">START THE TEST <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <span>THE INTEGRITY TEST // DIGITAL LITERACY PROJECT</span>
+    <span>RESPECT THE WORK. PROTECT THE INTEGRITY.</span>
+  </footer>
+</body>
+</html>
